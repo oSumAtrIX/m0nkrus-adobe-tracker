@@ -18,7 +18,9 @@ scraper = "0.27.0"
 tray-icon = "0.24.0"
 version-compare = "0.2.1"
 winreg = "0.56.0"
-winrt-notification = "0.5.1"
+# Maintained fork of winrt-notification. The original 0.5.1 pins windows 0.24,
+# whose import library mislinks std's WaitOnAddress to vertdll.dll on Rust 1.100+.
+tauri-winrt-notification = "0.8.1"
 
 [build-dependencies]
 winresource = "0.1.31"
