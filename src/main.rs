@@ -15,6 +15,7 @@ use eframe::{App, NativeOptions, run_native};
 use image::{GenericImageView, ImageFormat};
 use reqwest::blocking::Client;
 use scraper::{Html, Selector};
+use tauri_winrt_notification::{Duration as ToastDuration, Toast};
 use tray_icon::menu::{CheckMenuItem, Menu, MenuEvent, MenuItem, PredefinedMenuItem};
 use tray_icon::{Icon, MouseButton, MouseButtonState, TrayIcon, TrayIconBuilder, TrayIconEvent};
 use version_compare::Version;
@@ -23,7 +24,6 @@ use winreg::enums::{
     HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE, KEY_READ, KEY_SET_VALUE, KEY_WOW64_32KEY,
     KEY_WOW64_64KEY,
 };
-use winrt_notification::{Duration as ToastDuration, Toast};
 
 const DEFAULT_ADOBE_FOLDER: &str = r"C:\Program Files\Adobe";
 const APP_ICON_RESOURCE_ID: u16 = 1;
